@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/AdminDashboard.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/CustomerDashboard.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/GuiLauncher.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/LoginFrame.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/SeatSelectionDialog.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/TicketDialog.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/UIHelper.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/WelcomeFrame.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Booking.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/service/BookingService.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/Main.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Movie.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/FlatCoupon.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Discountable.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/PercentCoupon.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Hall.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/SnackDialog.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/gui/PaymentDialog.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/console/AdminMenu.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/console/ConsoleApp.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Admin.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Customer.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Seat.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/RegularSeat.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/Showtime.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/User.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/model/VipSeat.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/console/CustomerMenu.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/console/ConsoleView.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/console/ConsoleInput.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/exception/InvalidInputException.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/exception/SeatUnavailableException.java</file>
+            <file>file:/C:/Users/hammadullah/Documents/NetBeansProjects/CineBook/src/service/FileService.java</file>
+        </group>
+    </open-files>
+</project-private>
