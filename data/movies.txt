@@ -1,0 +1,12 @@
+1|Inception|Sci-Fi|148|1200.0
+2|The Dark Knight|Action|152|1000.0
+3|Interstellar|Sci-Fi|169|1100.0
+4|Coco|Animation|105|800.0
+5|Avatar|Sci-Fi|162|1300.0
+6|Joker|Drama|122|900.0
+7|Spider-Man: No Way Home|Action|148|1200.0
+8|Toy Story 3|Animation|103|800.0
+9|The Avengers|Action|143|1100.0
+10|Frozen|Animation|102|800.0
+11|Titanic|Romance|195|1000.0
+12|Oppenheimer|Drama|180|1400.0
