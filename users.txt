@@ -1,0 +1,2 @@
+Admin|admin|admin123|Cinema Manager
+Customer|demo|1234|Demo Customer
